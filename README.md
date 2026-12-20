@@ -1,9 +1,8 @@
 # Regional GRIB dataset catalog
 
-The URLs of the latest versions of regional GRIB datasets from some sources are changing irregularly after model runs.
+`sources.json` is a catalog of regional GRIB datasets from various sources, used for example by the GRIB plugin of OpenCPN.
 
-This repository contains predictably named JSON files contianing the information about the latest URL at which a certain GRIB resource was present when last scraped.
-The data sources are scraped every 3 hours at :25:00.
+Catalogs maintained by the data providers themselves are listed in `remote_catalogs.json` and merged into `sources.json` daily at 03:25 UTC by `scripts/remote_catalogs.py`.
 
 ## License
 

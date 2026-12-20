@@ -3,7 +3,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: '25 * * * *'
+    - cron: '25 3 * * *'
 jobs:
   job:
     permissions:
@@ -11,8 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install bs4
-      - run: scripts/openskiron.sh
       - run: scripts/remote_catalogs.py
-      - run: date --iso-8601=sec -u > openskiron.ts
+      # The daily commit keeps GitHub from disabling the schedule after 60 idle days
+      - run: date --iso-8601=sec -u > last_update.ts
       - uses: actions4git/add-commit-push@v1
