@@ -446,9 +446,9 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 Baltic Sea (Copernicus Marine CMEMS BAL)",
+            "source": "Surface Current Forecasts - Baltic Sea (Copernicus Marine CMEMS BAL)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
-            "description": "Gridded surface current forecasts (tidal + weather forcing) for the Baltic Sea outside the German/Danish waters covered by BSH's fine grids \u2014 Kattegat, Sweden, Finland, the Baltic states and Poland \u2014 extracted from the Copernicus Marine Service BAL analysis-and-forecast model (~1 nm grid) and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Generated using E.U. Copernicus Marine Service Information (https://doi.org/10.48670/moi-00010); this repackaging is NOT an official Copernicus product and is not endorsed by SMHI or Mercator Ocean International.",
+            "description": "Gridded surface current forecasts (tidal + weather forcing) for the Baltic Sea outside the German/Danish waters covered by BSH's fine grids - Kattegat, Sweden, Finland, the Baltic states and Poland - extracted from the Copernicus Marine Service BAL analysis-and-forecast model (~1 nm grid) and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Generated using E.U. Copernicus Marine Service Information (https://doi.org/10.48670/moi-00010); this repackaging is NOT an official Copernicus product and is not endorsed by SMHI or Mercator Ocean International.",
             "areas": [
                 {
                     "name": "Bothnian Bay",
@@ -511,7 +511,7 @@
                     ]
                 },
                 {
-                    "name": "Han\u00f6 Bay, Bornholm & Southern Sweden",
+                    "name": "Hano Bay, Bornholm & Southern Sweden",
                     "boundary": {
                         "lat_min": 54.8,
                         "lon_min": 14.5,
@@ -541,7 +541,7 @@
                     ]
                 },
                 {
-                    "name": "Kalmar Sound, \u00d6land & Gotland",
+                    "name": "Kalmar Sound, Oland & Gotland",
                     "boundary": {
                         "lat_min": 56.0,
                         "lon_min": 15.9,
@@ -586,7 +586,7 @@
                     ]
                 },
                 {
-                    "name": "Stockholm Archipelago, \u00c5land & Archipelago Sea",
+                    "name": "Stockholm Archipelago, Aland & Archipelago Sea",
                     "boundary": {
                         "lat_min": 58.6,
                         "lon_min": 17.3,
@@ -604,7 +604,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 Iberia/Biscay/Gibraltar (Copernicus Marine CMEMS IBI)",
+            "source": "Surface Current Forecasts - Iberia/Biscay/Gibraltar (Copernicus Marine CMEMS IBI)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Gridded surface current forecasts (tidal + weather + river forcing) for the NE Atlantic / Bay of Biscay / Iberian Peninsula, extracted from the Copernicus Marine Service IBI analysis-and-forecast model and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Generated using E.U. Copernicus Marine Service Information (https://doi.org/10.48670/moi-00027); this repackaging is NOT an official Copernicus product and is not endorsed by Mercator Ocean International.",
             "areas": [
@@ -672,7 +672,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 Mediterranean Sea (Copernicus Marine CMEMS MED)",
+            "source": "Surface Current Forecasts - Mediterranean Sea (Copernicus Marine CMEMS MED)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Gridded surface current forecasts (tidal + weather forcing) for the Mediterranean Sea, extracted from the Copernicus Marine Service MED analysis-and-forecast model and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Generated using E.U. Copernicus Marine Service Information (https://doi.org/10.48670/mds-00359); this repackaging is NOT an official Copernicus product and is not endorsed by CMCC or Mercator Ocean International.",
             "areas": [
@@ -830,7 +830,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 UK, Ireland & English Channel (Copernicus Marine CMEMS NWS)",
+            "source": "Surface Current Forecasts - UK, Ireland & English Channel (Copernicus Marine CMEMS NWS)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Gridded surface current forecasts (tidal + weather + river forcing) for the UK, Ireland and English Channel, extracted from the Copernicus Marine Service NWS (North West European Shelf) analysis-and-forecast model and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Generated using E.U. Copernicus Marine Service Information (https://doi.org/10.48670/moi-00054); this repackaging is NOT an official Copernicus product and is not endorsed by the Met Office or Mercator Ocean International.",
             "areas": [
@@ -1018,9 +1018,9 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 Canada (ECCC CIOPS)",
+            "source": "Surface Current Forecasts - Canada (ECCC CIOPS)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
-            "description": "Gridded surface current forecasts (tide + weather + river forcing) for British Columbia and Atlantic Canada, extracted from Environment and Climate Change Canada's Coastal Ice Ocean Prediction System (CIOPS-East, CIOPS-West, CIOPS-Salish Sea) and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Data Source: Environment and Climate Change Canada. Contains information licenced under the Data Server End-use Licence of Environment and Climate Change Canada (https://eccc-msc.github.io/open-data/licence/readme_en/). This repackaging is NOT an official ECCC product and is not endorsed by ECCC. Model currents in narrow passes and rapids are much weaker than reality \u2014 use the CHS station predictions there. Not for navigation.",
+            "description": "Gridded surface current forecasts (tide + weather + river forcing) for British Columbia and Atlantic Canada, extracted from Environment and Climate Change Canada's Coastal Ice Ocean Prediction System (CIOPS-East, CIOPS-West, CIOPS-Salish Sea) and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Data Source: Environment and Climate Change Canada. Contains information licenced under the Data Server End-use Licence of Environment and Climate Change Canada (https://eccc-msc.github.io/open-data/licence/readme_en/). This repackaging is NOT an official ECCC product and is not endorsed by ECCC. Model currents in narrow passes and rapids are much weaker than reality - use the CHS station predictions there. Not for navigation.",
             "areas": [
                 {
                     "name": "BC Central Coast & Haida Gwaii South",
@@ -1161,7 +1161,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Forecast Currents & Water Levels \u2014 Pacific Islands (NOAA STOFS-2D-Global)",
+            "source": "Forecast Currents & Water Levels - Pacific Islands (NOAA STOFS-2D-Global)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Forecast currents and water levels (tide + surge, depth-averaged) for Pacific islands without a regional model, from NOAA's Surge and Tide Operational Forecast System 2D Global (STOFS-2D-Global, ADCIRC) on the NOAA Open Data Dissemination program, interpolated from the model's unstructured mesh to a regular lat/lon grid and re-encoded as GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Water levels in metres above local mean sea level. Hourly to +96 h (at least +72 h), refreshed four times a day. Source: NOAA/NOS/OCS, public domain. Not an official NOAA product. Not for navigation.",
             "areas": [
@@ -1184,12 +1184,12 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 Norwegian Coast (MET Norway NorKyst v3)",
+            "source": "Surface Current Forecasts - Norwegian Coast (MET Norway NorKyst v3)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Gridded surface current forecasts (tide + weather + river forcing) for the Norwegian coast and fjords, extracted from the MET Norway NorKyst v3 (ROMS, 800 m) ocean model, regridded to a regular lat/lon grid and re-encoded as compact GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Open sea far from land is left out to keep files small. Based on data from the Norwegian Meteorological Institute (MET Norway), licensed CC-BY-4.0; this repackaging is NOT an official MET Norway product and is not endorsed by MET Norway. Not for official navigation.",
             "areas": [
                 {
-                    "name": "Helgeland \u2013 Bod\u00f8 \u2013 Lofoten",
+                    "name": "Helgeland - Bodo - Lofoten",
                     "boundary": {
                         "lat_min": 63.7,
                         "lon_min": 9.5,
@@ -1204,7 +1204,7 @@
                     ]
                 },
                 {
-                    "name": "Skagerrak, Oslofjord & S\u00f8rlandet",
+                    "name": "Skagerrak, Oslofjord & Sorlandet",
                     "boundary": {
                         "lat_min": 57.8,
                         "lon_min": 5.5,
@@ -1219,7 +1219,7 @@
                     ]
                 },
                 {
-                    "name": "Vester\u00e5len \u2013 Troms\u00f8 \u2013 Finnmark",
+                    "name": "Vesteralen - Tromso - Finnmark",
                     "boundary": {
                         "lat_min": 67.5,
                         "lon_min": 12.0,
@@ -1234,7 +1234,7 @@
                     ]
                 },
                 {
-                    "name": "West coast: Stavanger \u2013 Bergen \u2013 \u00c5lesund \u2013 Trondheim",
+                    "name": "West coast: Stavanger - Bergen - Alesund - Trondheim",
                     "boundary": {
                         "lat_min": 58.8,
                         "lon_min": 4.0,
@@ -1252,7 +1252,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Surface Current Forecasts \u2014 US Waters (NOAA OFS)",
+            "source": "Surface Current Forecasts - US Waters (NOAA OFS)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "Gridded surface current forecasts (tidal + weather + river forcing) for US waters, extracted and re-encoded from official NOAA NOS Operational Forecast System model guidance by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). NOAA data is public domain (U.S. Government work); this repackaging is NOT an official NOAA product and is not endorsed by NOAA.",
             "areas": [
@@ -1485,7 +1485,7 @@
         },
         {
             "remote_catalog": "https://marcelrv.github.io/signalk-router-data/opencpn/sources.json",
-            "source": "Forecast Currents \u2014 Dutch Wadden Sea & Delta (Rijkswaterstaat DCSM-FM)",
+            "source": "Forecast Currents - Dutch Wadden Sea & Delta (Rijkswaterstaat DCSM-FM)",
             "url": "https://marcelrv.github.io/signalk-router-data/?type=grib2",
             "description": "High-resolution (~250 m) forecast currents (tide + wind + surge, depth-averaged) for the Dutch Wadden Sea and the Delta, from Rijkswaterstaat's operational DCSM-FM 100 m model as published on the open NOOS Matroos server, regridded to a regular lat/lon grid and re-encoded as GRIB2 by signalk-router-data scripts (https://github.com/marcelrv/signalk-router-data). Hourly, from the model analysis to +48 h (at least +25 h), refreshed four times a day. Depth-averaged, so speeds are ~20% below surface-current models such as BSH. Source: Rijkswaterstaat / Deltares DCSM-FM (NOOS Matroos), open data (CC0 1.0); processed by signalk-router-data, licensed CC-BY-4.0. Not an official Rijkswaterstaat product and not endorsed by Rijkswaterstaat or Deltares. Not for official navigation.",
             "areas": [
